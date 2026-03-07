@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1060019659721",
+    "project_id": "mindtwin-60879",
+    "storage_bucket": "mindtwin-60879.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1060019659721:android:f257490618e5291589fe18",
+        "android_client_info": {
+          "package_name": "com.example.mindtwin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGhM7hYLHiVHihimxR-BIrEHxSH1i16zU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
